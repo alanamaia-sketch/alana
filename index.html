@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegance Joias</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f1eb;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#8B6F47,#D4AF37);
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    background:#222;
+}
+
+nav button{
+    padding:15px 20px;
+    border:none;
+    background:none;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+nav button:hover,
+nav button.active{
+    background:#D4AF37;
+    color:#222;
+}
+
+.tab{
+    display:none;
+    padding:40px;
+    max-width:1000px;
+    margin:auto;
+    animation:fade .4s;
+}
+
+.tab.active{
+    display:block;
+}
+
+h2{
+    color:#8B6F47;
+    margin-bottom:15px;
+}
+
+p{
+    margin-bottom:15px;
+    line-height:1.7;
+}
+
+ul{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💎 Elegance Joias</h1>
+<p>Conheça os materiais, pedras preciosas, tipos de joias e como combiná-las.</p>
+</header>
+
+<nav>
+<button class="active" onclick="openTab('inicio',this)">Início</button>
+<button onclick="openTab('materiais',this)">Materiais</button>
+<button onclick="openTab('pedras',this)">Pedras</button>
+<button onclick="openTab('joias',this)">Tipos de Joias</button>
+<button onclick="openTab('looks',this)">Combinações</button>
+</nav>
+
+<!-- ABA 1 -->
+<section id="inicio" class="tab active">
+<div class="card">
+<h2>Bem-vindo</h2>
+
+<p>
+As joias acompanham a humanidade há milhares de anos, representando elegância,
+riqueza, tradição e personalidade. Hoje elas são utilizadas tanto em ocasiões
+especiais quanto no dia a dia.
+</p>
+
+<p>
+Neste site você conhecerá os principais materiais utilizados na fabricação de
+joias, as pedras preciosas mais famosas, os diferentes tipos de joias e como
+combiná-las com diversos estilos de roupa.
+</p>
+
+</div>
+</section>
+
+<!-- ABA 2 -->
+<section id="materiais" class="tab">
+
+<div class="card">
+<h2>Materiais Utilizados nas Joias</h2>
+
+<ul>
+<li><b>Ouro:</b> Material nobre disponível em ouro amarelo, branco e rosé. Muito resistente e sofisticado.</li>
+
+<li><b>Prata:</b> Elegante, acessível e bastante utilizada em joias modernas.</li>
+
+<li><b>Platina:</b> Metal raro, extremamente resistente e muito valorizado.</li>
+
+<li><b>Aço Inoxidável:</b> Excelente para joias contemporâneas devido à sua durabilidade.</li>
+
+<li><b>Titânio:</b> Leve, resistente e ideal para pessoas com alergias.</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- ABA 3 -->
+<section id="pedras" class="tab">
+
+<div class="card">
+<h2>Pedras Preciosas Mais Conhecidas</h2>
+
+<ul>
+
+<li><b>Diamante 💎</b> — símbolo de luxo, pureza e resistência.</li>
+
+<li><b>Rubi ❤️</b> — representa paixão, amor e coragem.</li>
+
+<li><b>Safira 💙</b> — ligada à sabedoria, serenidade e elegância.</li>
+
+<li><b>Esmeralda 💚</b> — simboliza esperança, natureza e prosperidade.</li>
+
+<li><b>Ametista 💜</b> — conhecida por sua beleza e tonalidade violeta.</li>
+
+<li><b>Topázio</b> — muito utilizado em joias delicadas.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ABA 4 -->
+<section id="joias" class="tab">
+
+<div class="card">
+<h2>Principais Tipos de Joias</h2>
+
+<p><b>Anéis</b><br>
+Utilizados como símbolo de compromisso, casamento ou apenas como acessório de moda.</p>
+
+<p><b>Colares</b><br>
+Valorizam o pescoço e complementam diferentes estilos.</p>
+
+<p><b>Brincos</b><br>
+Podem ser pequenos e discretos ou grandes para destacar o visual.</p>
+
+<p><b>Pulseiras</b><br>
+Acrescentam elegância aos braços e combinam facilmente com relógios.</p>
+
+<p><b>Pingentes</b><br>
+Personalizam colares com símbolos, letras ou pedras preciosas.</p>
+
+</div>
+
+</section>
+
+<!-- ABA 5 -->
+<section id="looks" class="tab">
+
+<div class="card">
+
+<h2>Como Combinar Joias com as Roupas</h2>
+
+<ul>
+
+<li><b>Look Casual:</b> utilize brincos pequenos, pulseiras delicadas e colares discretos.</li>
+
+<li><b>Look Social:</b> prefira ouro, pérolas ou diamantes para transmitir elegância.</li>
+
+<li><b>Vestidos Pretos:</b> combinam praticamente com qualquer pedra preciosa.</li>
+
+<li><b>Roupas Claras:</b> joias douradas destacam bastante.</li>
+
+<li><b>Roupas Escuras:</b> prata, ouro branco e pedras coloridas criam excelente contraste.</li>
+
+<li><b>Eventos Noturnos:</b> use peças maiores e mais brilhantes.</li>
+
+<li><b>Visual Minimalista:</b> escolha poucas joias para manter a sofisticação.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Elegance Joias • Site demonstrativo em HTML, CSS e JavaScript.</p>
+</footer>
+
+<script>
+
+function openTab(tabId, btn){
+
+let tabs=document.querySelectorAll(".tab");
+tabs.forEach(tab=>{
+tab.classList.remove("active");
+});
+
+let buttons=document.querySelectorAll("nav button");
+buttons.forEach(button=>{
+button.classList.remove("active");
+});
+
+document.getElementById(tabId).classList.add("active");
+btn.classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
